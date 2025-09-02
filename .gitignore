@@ -1,0 +1,19 @@
+# Build output
+.next/
+out/
+
+# Dependencies
+node_modules/
+
+# Sensitive files
+.env*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vercel
